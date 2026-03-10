@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smile Please – Awesome Photography</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ========== NAV ========== -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo">
+                <img src="images/logo.png" alt="Smile Please Logo" />
+            </a>
+            <ul class="nav__links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact" class="nav__cta">Book Us</a></li>
+            </ul>
+            <button class="nav__burger" id="burger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav__mobile" id="mobileMenu">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Book Us</a>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="images/photo-mc-stage.jpg" alt="Event Photography" class="hero__img" />
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content fade-up">
+            <p class="hero__eyebrow">Perth's Premier Event Photographer</p>
+            <h1 class="hero__title">Every Moment<br /><em>Deserves to Shine</em></h1>
+            <p class="hero__sub">Capturing the joy, colour and emotion of life's biggest celebrations.</p>
+            <div class="hero__actions">
+                <a href="#gallery" class="btn btn--gold">View Our Work</a>
+                <a href="#contact" class="btn btn--outline">Book a Session</a>
+            </div>
+        </div>
+        <a href="#about" class="hero__scroll" aria-label="Scroll down">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <div class="stats">
+        <div class="stats__item">
+            <span class="stats__num" data-target="8">0</span><span>+</span>
+            <p>Years Experience</p>
+        </div>
+        <div class="stats__divider"></div>
+        <div class="stats__item">
+            <span class="stats__num" data-target="500">0</span><span>+</span>
+            <p>Events Captured</p>
+        </div>
+        <div class="stats__divider"></div>
+        <div class="stats__item">
+            <span class="stats__num" data-target="1200">0</span><span>+</span>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stats__divider"></div>
+        <div class="stats__item">
+            <span class="stats__num" data-target="100">0</span><span>%</span>
+            <p>Satisfaction Rate</p>
+        </div>
+    </div>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+        <div class="container about__grid">
+            <div class="about__images fade-left">
+                <img src="images/photo-lifestyle-outdoors.jpg" alt="Smile Please Photographers"
+                    class="about__img about__img--main" />
+                <img src="images/photo-cultural-duo.jpg" alt="Cultural Event" class="about__img about__img--accent" />
+                <div class="about__badge">
+                    <img src="images/logo.png" alt="Smile Please" />
+                </div>
+            </div>
+            <div class="about__text fade-right">
+                <span class="section__label">Who We Are</span>
+                <h2 class="section__title">We Don't Just Take Photos.<br />We <em>Tell Your Story.</em></h2>
+                <p>Based in Perth, Western Australia, Smile Please is a passionate photography studio specialising in
+                    South Asian events, multicultural celebrations, weddings, birthdays and community gatherings.</p>
+                <p>Our lens captures what words can't — the laughter, the tears of joy, the stolen glances and the
+                    spontaneous dance moves that make your event uniquely yours.</p>
+                <ul class="about__list">
+                    <li><span class="about__icon">✦</span> Professional-grade equipment &amp; editing</li>
+                    <li><span class="about__icon">✦</span> Fast 7–14 day photo delivery</li>
+                    <li><span class="about__icon">✦</span> Culturally sensitive &amp; experienced team</li>
+                    <li><span class="about__icon">✦</span> Available across greater Perth &amp; WA</li>
+                </ul>
+                <a href="#contact" class="btn btn--gold">Let's Connect</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header fade-up">
+                <span class="section__label">What We Offer</span>
+                <h2 class="section__title">Our Photography <em>Services</em></h2>
+                <p class="section__desc">From intimate portraits to grand celebrations — we cover it all with passion
+                    and precision.</p>
+            </div>
+            <div class="services__grid">
+                <div class="service-card fade-up" style="--delay:.1s">
+                    <div class="service-card__icon">💍</div>
+                    <h3>Weddings &amp; Engagements</h3>
+                    <p>Full-day coverage of your most important day. From Mehndi to reception, we capture every ritual
+                        and emotion.</p>
+                </div>
+                <div class="service-card fade-up" style="--delay:.2s">
+                    <div class="service-card__icon">🎉</div>
+                    <h3>Birthdays &amp; Milestones</h3>
+                    <p>First birthdays, sweet 16s, 50th celebrations — every milestone deserves beautiful memories.</p>
+                </div>
+                <div class="service-card fade-up" style="--delay:.3s">
+                    <div class="service-card__icon">🌸</div>
+                    <h3>Cultural &amp; Community Events</h3>
+                    <p>Festivals, Diwali, Baisakhi, Navratri and cultural galas — we honour your traditions through our
+                        lens.</p>
+                </div>
+                <div class="service-card fade-up" style="--delay:.4s">
+                    <div class="service-card__icon">🏢</div>
+                    <h3>Corporate Events</h3>
+                    <p>Conferences, award nights, product launches and team events captured with professional polish.
+                    </p>
+                </div>
+                <div class="service-card fade-up" style="--delay:.5s">
+                    <div class="service-card__icon">👨‍👩‍👧</div>
+                    <h3>Family &amp; Portraits</h3>
+                    <p>Timeless family portraits and individual headshots in studio or on location across Perth.</p>
+                </div>
+                <div class="service-card fade-up" style="--delay:.6s">
+                    <div class="service-card__icon">🎄</div>
+                    <h3>Special Occasions</h3>
+                    <p>Christmas parties, charity galas, baby showers and every celebration in between.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section__header fade-up">
+                <span class="section__label">Our Portfolio</span>
+                <h2 class="section__title">Moments We've <em>Preserved</em></h2>
+            </div>
+        </div>
+        <div class="gallery__grid">
+            <div class="gallery__item gallery__item--tall fade-up" style="--delay:.05s">
+                <img src="images/photo-baby-portrait.jpg" alt="Baby portrait" />
+                <div class="gallery__overlay"><span>Portraits</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.1s">
+                <img src="images/photo-cultural-duo.jpg" alt="Cultural event" />
+                <div class="gallery__overlay"><span>Cultural Events</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.15s">
+                <img src="images/photo-dance-event.jpg" alt="Dance event" />
+                <div class="gallery__overlay"><span>Events</span></div>
+            </div>
+            <div class="gallery__item gallery__item--wide fade-up" style="--delay:.2s">
+                <img src="images/photo-event-group.jpg" alt="Community event" />
+                <div class="gallery__overlay"><span>Community</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.25s">
+                <img src="images/photo-birthday-boy.jpg" alt="Birthday" />
+                <div class="gallery__overlay"><span>Birthdays</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.3s">
+                <img src="images/photo-portrait-man.jpg" alt="Portrait" />
+                <div class="gallery__overlay"><span>Portraits</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.35s">
+                <img src="images/photo-mehndi-couple.jpg" alt="Mehndi ceremony" />
+                <div class="gallery__overlay"><span>Weddings</span></div>
+            </div>
+            <div class="gallery__item gallery__item--tall fade-up" style="--delay:.4s">
+                <img src="images/photo-mc-stage.jpg" alt="Stage event" />
+                <div class="gallery__overlay"><span>Events</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.45s">
+                <img src="images/photo-boy-donut.jpg" alt="Birthday candid" />
+                <div class="gallery__overlay"><span>Candid</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.5s">
+                <img src="images/photo-girl-star.jpg" alt="Celebration" />
+                <div class="gallery__overlay"><span>Celebrations</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.55s">
+                <img src="images/photo-baby-stroller.jpg" alt="Family" />
+                <div class="gallery__overlay"><span>Family</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.6s">
+                <img src="images/photo-dance-performance.jpg" alt="Dance performance" />
+                <div class="gallery__overlay"><span>Performances</span></div>
+            </div>
+            <div class="gallery__item fade-up" style="--delay:.65s">
+                <img src="images/photo-birthday-cake.jpg" alt="Birthday cake celebration" />
+                <div class="gallery__overlay"><span>Birthdays</span></div>
+            </div>
+            <div class="gallery__item gallery__item--wide fade-up" style="--delay:.7s">
+                <img src="images/photo-christmas.jpg" alt="Christmas event" />
+                <div class="gallery__overlay"><span>Special Occasions</span></div>
+            </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox__close" id="lbClose">✕</button>
+            <button class="lightbox__prev" id="lbPrev">&#8249;</button>
+            <button class="lightbox__next" id="lbNext">&#8250;</button>
+            <img src="" alt="" class="lightbox__img" id="lbImg" />
+            <p class="lightbox__caption" id="lbCaption"></p>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section__header fade-up">
+                <span class="section__label">Kind Words</span>
+                <h2 class="section__title">What Our Clients <em>Say</em></h2>
+            </div>
+            <div class="testi__track" id="testiTrack">
+                <div class="testi__card">
+                    <div class="testi__stars">★★★★★</div>
+                    <p>"Smile Please captured our daughter's first birthday so beautifully. Every tiny moment was
+                        preserved. We were in tears looking through the photos!"</p>
+                    <div class="testi__author">
+                        <div class="testi__avatar">P</div>
+                        <div>
+                            <strong>Priya S.</strong>
+                            <span>Birthday Event, Perth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi__card">
+                    <div class="testi__stars">★★★★★</div>
+                    <p>"We booked them for our Diwali community event and the photos were absolutely stunning.
+                        Professional, friendly and incredibly talented."</p>
+                    <div class="testi__author">
+                        <div class="testi__avatar">R</div>
+                        <div>
+                            <strong>Rajinder K.</strong>
+                            <span>Cultural Festival, Perth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi__card">
+                    <div class="testi__stars">★★★★★</div>
+                    <p>"From our Mehndi to the reception, Smile Please was right there capturing every smile, every
+                        dance, every precious moment. Highly recommend!"</p>
+                    <div class="testi__author">
+                        <div class="testi__avatar">A</div>
+                        <div>
+                            <strong>Amandeep &amp; Simran</strong>
+                            <span>Wedding, Perth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi__card">
+                    <div class="testi__stars">★★★★★</div>
+                    <p>"The photos from our corporate gala were delivered within a week and were absolutely perfect.
+                        Very professional team!"</p>
+                    <div class="testi__author">
+                        <div class="testi__avatar">M</div>
+                        <div>
+                            <strong>Michael T.</strong>
+                            <span>Corporate Event, Perth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testi__dots" id="testiDots"></div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+        <div class="container contact__grid">
+            <div class="contact__info fade-left">
+                <span class="section__label">Get In Touch</span>
+                <h2 class="section__title">Ready to <em>Book?</em></h2>
+                <p>We'd love to be part of your special day. Reach out and let's create something beautiful together.
+                </p>
+                <ul class="contact__details">
+                    <li>
+                        <span class="contact__icon">📍</span>
+                        <div>
+                            <strong>Location</strong>
+                            <a href="https://share.google/VAvMeSQaDDCxHGpJ1" target="_blank" rel="noopener">107
+                                Streatham St, Perth WA</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact__icon">📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <a href="tel:+61421807000">+61 421 807 000</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact__icon">⏰</span>
+                        <div>
+                            <strong>Hours</strong>
+                            <span>Mon–Sun: 9:00 AM – 7:30 PM</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact__icon">📘</span>
+                        <div>
+                            <strong>Facebook</strong>
+                            <a href="https://www.facebook.com/people/Smile-Please/61567123580860/" target="_blank"
+                                rel="noopener">@SmilePlease</a>
+                        </div>
+                    </li>
+                </ul>
+                <a href="https://share.google/VAvMeSQaDDCxHGpJ1" target="_blank" rel="noopener"
+                    class="btn btn--gold">View on Google Maps</a>
+            </div>
+            <div class="contact__form fade-right">
+                <form id="contactForm" novalidate>
+                    <div class="form__group">
+                        <label for="fname">Full Name</label>
+                        <input type="text" id="fname" name="name" placeholder="Your full name" required />
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="femail">Email</label>
+                            <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+                        </div>
+                        <div class="form__group">
+                            <label for="fphone">Phone</label>
+                            <input type="tel" id="fphone" name="phone" placeholder="+61 4XX XXX XXX" />
+                        </div>
+                    </div>
+                    <div class="form__group">
+                        <label for="fservice">Event Type</label>
+                        <select id="fservice" name="service">
+                            <option value="">Select event type…</option>
+                            <option>Wedding / Engagement</option>
+                            <option>Birthday / Milestone</option>
+                            <option>Cultural / Festival Event</option>
+                            <option>Corporate Event</option>
+                            <option>Family Portrait</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="fmsg">Message</label>
+                        <textarea id="fmsg" name="message" rows="4"
+                            placeholder="Tell us about your event, date, location…"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--gold btn--full">Send Enquiry</button>
+                    <p class="form__success" id="formSuccess">Thank you! We'll be in touch soon. 📸</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <img src="images/logo.png" alt="Smile Please" class="footer__logo" />
+            <p class="footer__tagline">Awesome Photography · Perth, WA</p>
+            <div class="footer__links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+                <a href="https://www.facebook.com/people/Smile-Please/61567123580860/" target="_blank"
+                    rel="noopener">Facebook</a>
+            </div>
+            <p class="footer__copy">© 2026 Smile Please. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
